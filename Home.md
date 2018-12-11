@@ -1,1 +1,1 @@
-Welcome to the kafka-python wiki this is a test!
+Welcome to the kafka-python wiki!
